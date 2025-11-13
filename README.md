@@ -1,5 +1,11 @@
 ## Hi there 👋
 
+  LoochGRetail here. 
+  I work in real estate, and originally was tasked with using ChatGPT to learn M/Power Query and create excel tables.
+  It then morphed into me taking over a Power BI dashboard that a consultant built and owning that. 
+
+  Now, I am looking into automating workflows, incorporating AI into our company daily use, and leveraging SQL. 
+
 <!--
 **LoochGRetail/LoochGRetail** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
